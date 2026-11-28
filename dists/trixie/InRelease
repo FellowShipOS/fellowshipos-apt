@@ -6,7 +6,7 @@ Label: FellowshipOS
 Suite: trixie
 Codename: trixie
 Version: 0.8.0
-Date: Sat, 28 Nov 2026 22:32:12 GMT
+Date: Sat, 28 Nov 2026 22:33:14 GMT
 Architectures: amd64
 Components: main
 Description: FellowshipOS Desktop updates for Debian trixie
@@ -21,17 +21,17 @@ SHA512:
  91dffeba469aa80e00d9b5ee7c3b90700a18fbf930455a37db2bdf215156a22499f384724b642d13dbd92e531c2cb52427f5bf765c247145af36ae54888095f1             2573 main/binary-amd64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEEmpBVhC3gQi0Nm3r9c9Rsn2gLtxUFAmsLVmwACgkQc9Rsn2gL
-txU07BAAoK2pWrakj8PFpRIc8L2PNPNhk2S4dgnK4pRQcxUGHsgxR1PNHt1e6rZL
-/yRd3HoT6u4D7FrUhXB1P2pbKYK17uHiOwqj73iUpetnw6p9s2EmiGDeHsbxW+4E
-1ZsyQ6LT7qfAMjLvGow6yR11ivqgcKke2dgOIXvjKJ2s7Ji/vCMu7dq7tgrvIrJN
-DslhZeqQsoI27pu1nNFlh+fp/iOEQfFmPsbpxOssESX5XcHcAZHhV5PhfmS+aU7W
-+YWuAtAi+ypx4b8V2lti5g0jm1HxvWZLkUhYaAHs8Z9Gezcx/sKWmGA3dVWhuL2E
-NsRzRZTUnWnHzHBLnllHL79f6A0K21PD+hXXxJ7+MlPRoThheNOf908ZnahOu9m9
-5eORcVcvf+urO0FWStk+K6ALlgTGTEmUWq4il+1l9B+XTnsN5yxpDWO4EK9QL/UV
-jlNIogkYuemSFx+r3A/AoYvPelnf9Jsyg+D00lfsW+lFADytRj2XXZxzahXTkcrg
-TaHgwLDV1OavwVX0Aae1rLBuJZkc2eCeaRns+n6+KBBcEWdhCbhK0vnMg6PJQIH7
-+V3kBYYqmZjDYGXdX596hMPeqIGh0TW+hqo4B5zcibnPZiYKprBsRPRTgfT1oS88
-cpLc6fQ/cWbKolY/1dm9ALyIuqMDDDCeo3emK6e1hzf/k9A0ROA=
-=oIoj
+iQIzBAEBCgAdFiEEmpBVhC3gQi0Nm3r9c9Rsn2gLtxUFAmsLVqoACgkQc9Rsn2gL
+txVACQ//eIO2na9fEq3J+h0TyZA1iAAqjTn/pQacWX/HDj5o1HD9XmgAC9aFfC2+
+zEsZz2NAyc5iKe15igJSpY7W+odNhr1GR94bo6i+4FqBMVUmYmLOovOSCO1kDhbJ
+xMSs+XN5uREMyr9aljfxFtVoOJbgXSkCEM0qDtOSmWWTCDVXa9efhat8IgmuT/Vg
+BU9EIo2A8e7QxVlDCAXzznfG4ucJyhhT7cjAEBZ23k2O4fshsQ0qMOQBbtjyo8TT
+Ci/jg3PgM3XeF4SwmNcDO8ads891HkbYVaCAUnNiWZdtOFxuw8jYOjS2uXjMYWFs
+nO4WCsrrigT1f6P2vf/T8I0O0YOOOZbofkurm1WPhLZpqNWke/DpnGU6Q8J/Wc8O
+LhWWN6DnRNxx4eVBLzaFjxk5R84/tQxrPtqRbM5M9Sj9gwwK2CZaCS14gv1xHJDe
+6PARiBQStMdtzWbEi/uWtljaYMetldeXOhLeYbQ+dagxtASPfnVzLE1lcI0w5U1N
+klhUfZSbDd25FNFGVYz1jFpykzV0bGn03Rf8VYFq4Cka5pv6r74UpEITPzK4YjH6
+3BDVVCtV3lbKLriC1NMD6SBYAx+xq47wxXp2mTPXlxksvO3cf/azY1dICK01tRpz
+NjJo4nfELuD4Avj/9zpudsw4KZzaVfLDKz0YNLf+hoqydT575l4=
+=nQBf
 -----END PGP SIGNATURE-----
