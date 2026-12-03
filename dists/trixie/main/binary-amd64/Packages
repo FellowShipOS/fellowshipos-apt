@@ -189,6 +189,34 @@ Description: The FellowshipOS desktop
  backend, with the shared themes and session starter.
 
 Package: fellowship-desktop
+Version: 0.15.0
+Architecture: amd64
+Maintainer: Chris <chris@fellowshipos.invalid>
+Installed-Size: 406484
+Depends: libgbm1, libinput10, libseat1, libudev1, libxkbcommon0, xkb-data, kbd,
+ libwayland-client0, libwayland-server0, libwayland-egl1, libegl1,
+ libegl-mesa0, libgl1-mesa-dri, fonts-dejavu-core, dbus,
+ xdg-desktop-portal, xdg-desktop-portal-gtk, libglib2.0-0t64, libglib2.0-bin, file,
+ pipewire, pipewire-pulse, pipewire-alsa, wireplumber, libspa-0.2-bluetooth, greetd, cage, accountsservice,
+ pkexec, polkitd, iproute2, xwayland, libxcb-cursor0, libpipewire-0.3-0t64, flatpak, qt6-wayland, qtwayland5, packagekit, appstream, apt-config-icons, curl, sqv, ca-certificates,
+ gsettings-desktop-schemas, geoclue-2.0,
+ openssh-client, ssh-askpass-gnome, gpg-agent, gpgconf, pinentry-gnome3,
+ gstreamer1.0-tools, gstreamer1.0-plugins-base, gstreamer1.0-plugins-good,
+ strider, fellowship-theme-studio
+Filename: pool/main/f/fellowship-desktop/fellowship-desktop_0.15.0_amd64.deb
+Size: 91830168
+MD5sum: 4267c6f4e245202032284cd6739206e9
+SHA1: c564ee1061be032020e29e5daf728cecdaeeedb1
+SHA256: b28ee90a8196b7e463957bcf58eb1b8d3e6672b994fbc4c59ae2dddfac1ad4f9
+Section: x11
+Priority: optional
+Description: The FellowshipOS desktop
+ The Wayland compositor, the shell (top bar, dock, launcher), the
+ Fellowship graphical greeter and appearance service, the fellowship-msg
+ control tool, the notification service, and the xdg-desktop-portal Settings
+ backend, with the shared themes and session starter.
+
+Package: fellowship-desktop
 Version: 0.4.10
 Architecture: amd64
 Maintainer: Chris <chris@fellowshipos.invalid>
@@ -725,6 +753,46 @@ Description: FellowshipOS release name
  Names the system FellowshipOS Desktop 0.14.0 (The Shire) in /etc/os-release,
  the console's login banner and the GRUB boot entry, keeping Debian's
  release and code name where apt and install scripts look for them.
+
+Package: fellowship-release
+Version: 0.15.0
+Architecture: all
+Maintainer: Chris <chris@fellowshipos.invalid>
+Installed-Size: 60
+Depends: base-files
+Filename: pool/main/f/fellowship-release/fellowship-release_0.15.0_all.deb
+Size: 2396
+MD5sum: f00d8eded2e5a5c0cd1918df5876b27a
+SHA1: 5c3fdfb99d275607bede337ce2d28c474ecacb5d
+SHA256: 345b14ae81e9fa24a663325d68a08a848bf12d982499813572da2482533d1caf
+Section: admin
+Priority: optional
+Description: FellowshipOS release name
+ Names the system FellowshipOS Desktop 0.15.0 (The Shire) in /etc/os-release,
+ the console's login banner and the GRUB boot entry, keeping Debian's
+ release and code name where apt and install scripts look for them.
+
+Package: fellowship-theme-studio
+Version: 0.1.0
+Architecture: amd64
+Maintainer: Chris <chris@fellowshipos.invalid>
+Installed-Size: 31136
+Depends: libc6, libgcc-s1, libwayland-client0, libxkbcommon0, libegl1
+Recommends: zenity
+Breaks: fellowship-desktop (<< 0.15.0)
+Replaces: fellowship-desktop (<< 0.15.0)
+Filename: pool/main/f/fellowship-theme-studio/fellowship-theme-studio_0.1.0_amd64.deb
+Size: 6813580
+MD5sum: 5be3e09c258dbb64d5120046eb911802
+SHA1: 6d2e7d3ee2fb486e255ea735c745e62d0577d6f7
+SHA256: b77d840971a8048163dc90daad386c4066a7fc2cb1dd78fac433490c6722542c
+Section: x11
+Priority: optional
+Homepage: https://github.com/slackerchris/fellowship-theme-studio
+Description: Fellowship Theme Studio
+ Creates coordinated light and dark FellowshipOS themes from a picture or
+ chosen colours, previews them without changing the desktop, applies them,
+ and shares them as .fellowship-theme files.
 
 Package: strider
 Version: 0.1.0
