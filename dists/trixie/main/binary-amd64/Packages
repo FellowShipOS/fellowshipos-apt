@@ -107,6 +107,33 @@ Description: The FellowshipOS desktop
  backend, with the shared themes and session starter.
 
 Package: fellowship-desktop
+Version: 0.13.0
+Architecture: amd64
+Maintainer: Chris <chris@fellowshipos.invalid>
+Installed-Size: 442140
+Depends: libgbm1, libinput10, libseat1, libudev1, libxkbcommon0, xkb-data, kbd,
+ libwayland-client0, libwayland-server0, libwayland-egl1, libegl1,
+ libegl-mesa0, libgl1-mesa-dri, fonts-dejavu-core, dbus,
+ xdg-desktop-portal, xdg-desktop-portal-gtk, libglib2.0-0t64, libglib2.0-bin, file,
+ pipewire, pipewire-pulse, pipewire-alsa, wireplumber, libspa-0.2-bluetooth, greetd, cage, accountsservice,
+ pkexec, polkitd, iproute2, xwayland, libxcb-cursor0, libpipewire-0.3-0t64, flatpak, qt6-wayland, qtwayland5, packagekit, appstream, apt-config-icons, curl, sqv, ca-certificates,
+ gsettings-desktop-schemas, geoclue-2.0,
+ openssh-client, ssh-askpass-gnome, gpg-agent, gpgconf, pinentry-gnome3,
+ gstreamer1.0-tools, gstreamer1.0-plugins-base, gstreamer1.0-plugins-good
+Filename: pool/main/f/fellowship-desktop/fellowship-desktop_0.13.0_amd64.deb
+Size: 100275576
+MD5sum: 5790559bf2fb8885162fe23019595d16
+SHA1: 03eff24baa95023cd81fe511c60929fb413288da
+SHA256: e1e1cd66e4d088685369ec8de4f353db9161e64907db60faefbf76f40cd9a9a2
+Section: x11
+Priority: optional
+Description: The FellowshipOS desktop
+ The Wayland compositor, the shell (top bar, dock, launcher), the
+ Fellowship graphical greeter and appearance service, the fellowship-msg
+ control tool, the notification service, and the xdg-desktop-portal Settings
+ backend, with the shared themes and session starter.
+
+Package: fellowship-desktop
 Version: 0.4.10
 Architecture: amd64
 Maintainer: Chris <chris@fellowshipos.invalid>
@@ -589,4 +616,43 @@ Description: FellowshipOS release name
  Names the system FellowshipOS Desktop 0.12.0 (The Shire) in /etc/os-release,
  the console's login banner and the GRUB boot entry, keeping Debian's
  release and code name where apt and install scripts look for them.
+
+Package: fellowship-release
+Version: 0.13.0
+Architecture: all
+Maintainer: Chris <chris@fellowshipos.invalid>
+Installed-Size: 60
+Depends: base-files
+Filename: pool/main/f/fellowship-release/fellowship-release_0.13.0_all.deb
+Size: 2396
+MD5sum: f60b8a5fd1dd137512f550fa7011d65d
+SHA1: 6d5df3d0b176599b0a533dd8fa505ff7030083e1
+SHA256: 5a4f376547007805ffa0ae28c2985defa420e848ca1e4c297eafb04518bc0a48
+Section: admin
+Priority: optional
+Description: FellowshipOS release name
+ Names the system FellowshipOS Desktop 0.13.0 (The Shire) in /etc/os-release,
+ the console's login banner and the GRUB boot entry, keeping Debian's
+ release and code name where apt and install scripts look for them.
+
+Package: westlight
+Version: 0.1.0
+Architecture: amd64
+Maintainer: Chris <chris@fellowshipos.invalid>
+Installed-Size: 36248
+Depends: libc6, libgcc-s1, libatomic1, libglib2.0-0t64, zlib1g, libwebp7,
+ libwayland-client0, libxkbcommon0, libegl1, fellowship-desktop (>= 0.12.0)
+Recommends: zenity
+Filename: pool/main/f/westlight/westlight_0.1.0_amd64.deb
+Size: 8034044
+MD5sum: 8d09612f8465bdd3d25492e12530b571
+SHA1: d8067631c2f009482e56ffbac1f5aa0f056e788f
+SHA256: 31c9a1f34a3db807f58d984b88af8aa2126db652d6856955efd24f0fec11c999
+Section: graphics
+Priority: optional
+Homepage: https://github.com/slackerchris/westlight
+Description: Westlight, the FellowshipOS image viewer and editor
+ Views pictures in Strider's order and makes everyday edits: crop, rotate,
+ straighten and resize, saving a copy or replacing the original with the
+ original kept.
 
