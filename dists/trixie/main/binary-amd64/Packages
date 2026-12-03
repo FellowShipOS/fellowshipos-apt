@@ -80,6 +80,33 @@ Description: The FellowshipOS desktop
  backend, with the shared themes and session starter.
 
 Package: fellowship-desktop
+Version: 0.12.0
+Architecture: amd64
+Maintainer: Chris <chris@fellowshipos.invalid>
+Installed-Size: 442240
+Depends: libgbm1, libinput10, libseat1, libudev1, libxkbcommon0, xkb-data, kbd,
+ libwayland-client0, libwayland-server0, libwayland-egl1, libegl1,
+ libegl-mesa0, libgl1-mesa-dri, fonts-dejavu-core, dbus,
+ xdg-desktop-portal, xdg-desktop-portal-gtk, libglib2.0-0t64, libglib2.0-bin, file,
+ pipewire, pipewire-pulse, pipewire-alsa, wireplumber, libspa-0.2-bluetooth, greetd, cage, accountsservice,
+ pkexec, polkitd, iproute2, xwayland, libxcb-cursor0, libpipewire-0.3-0t64, flatpak, qt6-wayland, qtwayland5, packagekit, appstream, apt-config-icons, curl, sqv, ca-certificates,
+ gsettings-desktop-schemas, geoclue-2.0,
+ openssh-client, ssh-askpass-gnome, gpg-agent, gpgconf, pinentry-gnome3,
+ gstreamer1.0-tools, gstreamer1.0-plugins-base, gstreamer1.0-plugins-good
+Filename: pool/main/f/fellowship-desktop/fellowship-desktop_0.12.0_amd64.deb
+Size: 100286868
+MD5sum: 2d42c00b48e70093e9e39216fb50948a
+SHA1: f70f57fcc83182996b843e2f9f955c143d6fc72a
+SHA256: c62a5be5c46a8ec99cf0e335fd2e9fd9eae368f69eab3cdbb909d16aba72205f
+Section: x11
+Priority: optional
+Description: The FellowshipOS desktop
+ The Wayland compositor, the shell (top bar, dock, launcher), the
+ Fellowship graphical greeter and appearance service, the fellowship-msg
+ control tool, the notification service, and the xdg-desktop-portal Settings
+ backend, with the shared themes and session starter.
+
+Package: fellowship-desktop
 Version: 0.4.10
 Architecture: amd64
 Maintainer: Chris <chris@fellowshipos.invalid>
@@ -542,6 +569,24 @@ Section: admin
 Priority: optional
 Description: FellowshipOS release name
  Names the system FellowshipOS Desktop 0.11.0 (The Shire) in /etc/os-release,
+ the console's login banner and the GRUB boot entry, keeping Debian's
+ release and code name where apt and install scripts look for them.
+
+Package: fellowship-release
+Version: 0.12.0
+Architecture: all
+Maintainer: Chris <chris@fellowshipos.invalid>
+Installed-Size: 60
+Depends: base-files
+Filename: pool/main/f/fellowship-release/fellowship-release_0.12.0_all.deb
+Size: 2396
+MD5sum: abae9632374b6591219d8a9ff31d225c
+SHA1: 2b0a85edbe151be18964fe56b00ff8ab7331c5cf
+SHA256: f0a13abdf44fc1fa465c4da03e8e62ebd2f7851e6d8ebd0abaa89ae20b9b7992
+Section: admin
+Priority: optional
+Description: FellowshipOS release name
+ Names the system FellowshipOS Desktop 0.12.0 (The Shire) in /etc/os-release,
  the console's login banner and the GRUB boot entry, keeping Debian's
  release and code name where apt and install scripts look for them.
 
