@@ -118,6 +118,26 @@ Description: Fellowship Connect headless peer-to-peer connectivity service
  (fellowship.transfer.v1) for FellowshipOS Desktop and FellowshipOS-NAS.
  Ships disabled by default until explicitly enabled; zero GUI dependencies.
 
+Package: fellowship-connect
+Version: 0.3.0
+Architecture: amd64
+Maintainer: Chris <chris@fellowshipos.invalid>
+Installed-Size: 17796
+Depends: libc6, libgcc-s1, libsqlite3-0, systemd, polkitd
+Recommends: avahi-daemon, ufw
+Filename: pool/main/f/fellowship-connect/fellowship-connect_0.3.0_amd64.deb
+Size: 3960428
+MD5sum: 9b125478e4c1099fa230ccbec75d37e8
+SHA1: 2909e61e8fed557537b2efaf163ebc7d0ab54485
+SHA256: 55a94ca7ceabb5664378e3669574abd79882e26c79cedb3977980913eb082e05
+Section: net
+Priority: optional
+Homepage: https://github.com/slackerchris/fellowship-connect
+Description: Fellowship Connect headless peer-to-peer connectivity service
+ Optional native connectivity daemon, CLI, and scoped file-transfer module
+ (fellowship.transfer.v1) for FellowshipOS Desktop and FellowshipOS-NAS.
+ Ships disabled by default until explicitly enabled; zero GUI dependencies.
+
 Package: fellowship-connect-desktop
 Version: 0.1.0
 Architecture: amd64
@@ -219,6 +239,24 @@ Size: 1819800
 MD5sum: 8cf60a2ce9697f402829a2115646d36a
 SHA1: 489282ffc367c7a88fbe41aed77b74c53a922da8
 SHA256: ecaae4f997b97b367598dff8c79233b99052c27dc98b8a5e939ad7968edac316
+Section: net
+Priority: optional
+Homepage: https://github.com/slackerchris/fellowship-connect
+Description: Fellowship Connect desktop session integration agent
+ Per-user systemd session agent bridging Fellowship Connect with desktop
+ notifications and logind lock/suspend/logout lifecycle events.
+
+Package: fellowship-connect-desktop
+Version: 0.3.0
+Architecture: amd64
+Maintainer: Chris <chris@fellowshipos.invalid>
+Installed-Size: 8076
+Depends: libc6, libgcc-s1, fellowship-connect (= 0.3.0)
+Filename: pool/main/f/fellowship-connect-desktop/fellowship-connect-desktop_0.3.0_amd64.deb
+Size: 1856900
+MD5sum: 1a1d61ff635dc0b60ac69affaec4a525
+SHA1: 7b4dae4500b722693d6fc15e4b9717fc57ecd922
+SHA256: 68aab535341130a856e7a466a1fd7e53428a753e0c99d0385e86d66580597582
 Section: net
 Priority: optional
 Homepage: https://github.com/slackerchris/fellowship-connect
