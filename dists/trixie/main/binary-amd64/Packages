@@ -273,6 +273,34 @@ Description: The FellowshipOS desktop
  backend, with the shared themes and session starter.
 
 Package: fellowship-desktop
+Version: 0.17.0
+Architecture: amd64
+Maintainer: Chris <chris@fellowshipos.invalid>
+Installed-Size: 420556
+Depends: libgbm1, libinput10, libseat1, libudev1, libxkbcommon0, xkb-data, kbd,
+ libwayland-client0, libwayland-server0, libwayland-egl1, libegl1,
+ libegl-mesa0, libgl1-mesa-dri, fonts-dejavu-core, dbus,
+ xdg-desktop-portal, xdg-desktop-portal-gtk, libglib2.0-0t64, libglib2.0-bin, file,
+ pipewire, pipewire-pulse, pipewire-alsa, wireplumber, libspa-0.2-bluetooth, greetd, cage, accountsservice,
+ pkexec, polkitd, iproute2, xwayland, libxcb-cursor0, libpipewire-0.3-0t64, flatpak, qt6-wayland, qtwayland5, packagekit, appstream, apt-config-icons, curl, sqv, ca-certificates,
+ gsettings-desktop-schemas, geoclue-2.0,
+ openssh-client, ssh-askpass-gnome, gpg-agent, gpgconf, pinentry-gnome3,
+ gstreamer1.0-tools, gstreamer1.0-plugins-base, gstreamer1.0-plugins-good,
+ strider, fellowship-theme-studio, sting
+Filename: pool/main/f/fellowship-desktop/fellowship-desktop_0.17.0_amd64.deb
+Size: 96162092
+MD5sum: 441d0d887b278f921c4e8c5d48fe0ede
+SHA1: 21e31fba276f071185568765d46da265ad365375
+SHA256: 89fd13a841cd5938828955895c1e0bf270e540beeaab17e1f9d484feebfee16f
+Section: x11
+Priority: optional
+Description: The FellowshipOS desktop
+ The Wayland compositor, the shell (top bar, dock, launcher), the
+ Fellowship graphical greeter and appearance service, the fellowship-msg
+ control tool, the notification service, and the xdg-desktop-portal Settings
+ backend, with the shared themes and session starter.
+
+Package: fellowship-desktop
 Version: 0.4.10
 Architecture: amd64
 Maintainer: Chris <chris@fellowshipos.invalid>
@@ -864,6 +892,24 @@ Description: FellowshipOS release name
  the console's login banner and the GRUB boot entry, keeping Debian's
  release and code name where apt and install scripts look for them.
 
+Package: fellowship-release
+Version: 0.17.0
+Architecture: all
+Maintainer: Chris <chris@fellowshipos.invalid>
+Installed-Size: 20
+Depends: base-files
+Filename: pool/main/f/fellowship-release/fellowship-release_0.17.0_all.deb
+Size: 2176
+MD5sum: eaab4011e0c08e67a6dbe8c8e70f802d
+SHA1: 5585039150b5cbb129a1b9494ee30c5ad7da6b3f
+SHA256: 52e55422682cfeec5d87a3d13b901cc2a75a92bca0eb68df6da86e1bafc07e5d
+Section: admin
+Priority: optional
+Description: FellowshipOS release name
+ Names the system FellowshipOS Desktop 0.17.0 (The Shire) in /etc/os-release,
+ the console's login banner and the GRUB boot entry, keeping Debian's
+ release and code name where apt and install scripts look for them.
+
 Package: fellowship-theme-studio
 Version: 0.1.0
 Architecture: amd64
@@ -929,6 +975,31 @@ Description: Fellowship Theme Studio
  Creates coordinated light and dark FellowshipOS themes from a picture or
  chosen colours, previews them without changing the desktop, applies them,
  and shares them as .fellowship-theme files.
+
+Package: sting
+Version: 0.2.0
+Architecture: amd64
+Maintainer: Chris <chris@fellowshipos.invalid>
+Installed-Size: 19080
+Depends: libc6, libgcc-s1, libatomic1, libxkbcommon0, libxkbcommon-x11-0,
+ libwayland-client0, libx11-6, libx11-xcb1, libxcursor1, libxi6, fontconfig,
+ fellowship-desktop (>= 0.15.0)
+Recommends: xdg-desktop-portal
+Breaks: fellowship-notepad (<< 0.2.0)
+Replaces: fellowship-notepad (<< 0.2.0)
+Provides: fellowship-notepad
+Filename: pool/main/f/sting/sting_0.2.0_amd64.deb
+Size: 6450672
+MD5sum: b23e9a9dd5e8be77d56fb3ce67763d10
+SHA1: b70fae90ac202e69fa8a312dcad527f63e4a23aa
+SHA256: 26e2f346d474ad1fc5219f426c072a85f65d312ed29f4b3d1196787bc018deb2
+Section: editors
+Priority: optional
+Homepage: https://github.com/slackerchris/fellowship-notepad
+Description: Sting, a native recoverable text editor
+ Windows 11 Notepad-inspired tabs and editing, lightweight native syntax
+ highlighting, Markdown source/split/preview, session restoration and unsaved
+ document recovery. Derived from RusTXT v0.6.0; upstream attribution retained.
 
 Package: strider
 Version: 0.1.0
