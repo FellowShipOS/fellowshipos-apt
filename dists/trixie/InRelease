@@ -6,32 +6,32 @@ Label: FellowshipOS
 Suite: trixie
 Codename: trixie
 Version: 0.21.0
-Date: Sat, 05 Dec 2026 16:19:31 GMT
+Date: Sat, 05 Dec 2026 16:42:54 GMT
 Architectures: amd64
 Components: main
 Description: FellowshipOS Desktop updates for Debian trixie
 MD5Sum:
- cacd1c1c0608da8ef78a0044ef097245            68376 main/binary-amd64/Packages
- a5c979992a439766dcbca749b9cbd8a8             9308 main/binary-amd64/Packages.gz
+ 0bd4e593b5481b039a9fd5fcd4b8f9b8            69999 main/binary-amd64/Packages
+ f26deeeac01159705e89c5d4d3271284             9510 main/binary-amd64/Packages.gz
 SHA256:
- 5f40b0e997f748e63855e0bc685ccfed8c0cdad3cf66bbfdabbf769ae6d3d1d0            68376 main/binary-amd64/Packages
- 898d933333c37131f92d0aa823bf651cf5bd1079a643dd1579e443b69815388d             9308 main/binary-amd64/Packages.gz
+ 5d623a108c85c0861baad32b505d69580a516497d8eedfbf8167db9933680039            69999 main/binary-amd64/Packages
+ cc39322e745b933cc144dcc4f7f14c2baf72739b1de7905f91612b6c67034d18             9510 main/binary-amd64/Packages.gz
 SHA512:
- 2e81bf9d29f6908cb78c75818c391a64c329020cfbab993bab2c006dd669cced71676fe6429bca2bd155ca74fadf28909455bb67d14ca08f2f0c0f235c1373e8            68376 main/binary-amd64/Packages
- b1feac20caf6be42911e9bae485da0cf38b02a3c922d0b6aa6a7e9bc4c632656e5ee388bd8baedd668c1076159b3ceccf0206aac64c530426cad875724227105             9308 main/binary-amd64/Packages.gz
+ b0c5e4052874ca50e440f613626187ed69ee8cc30e6447679e74b77b232032f23c23ba7a8751c7648dae251ba31749c98be39d92e03666beff8b35593a724012            69999 main/binary-amd64/Packages
+ 8a5a96c0d90f9d0abf37a30c54359a57bcd475332d6287cfebc33f6e8b1b4745499d5f62bc43780281907a5cc7f008160874f899ba2a203698f93d62017b03a0             9510 main/binary-amd64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEEmpBVhC3gQi0Nm3r9c9Rsn2gLtxUFAmsUOZMACgkQc9Rsn2gL
-txUvTA//YQMz2+3n+LzAYPWdhF/jPS4RkLNaenp2vWCmJ8C1u1xyoWwuPXB03kS4
-dIJe+E41uPau2F6wAmknM0812/oMRpWDbittsISd4nNETjxQPH4NhNhfyS6F0ZG2
-AywAe+qqoZrciJqRgSZjUpGeTJD2u5W4ddrUfvQFN6aD6h+W5a10imwnh3w7BuKH
-2kVfu27u8ZrgeC3ibdfhBUtOmvCgvI/j67VdDi19e+BhpT6GApYB0L8SPhMKAu3h
-IkQAm9ZqdTGPP/An6ZOWMKn1Z8FDOGaA/Hq6atCgvszUlSVykTr0eppUf1QRdV8R
-6TmAt1E7m8ePBnwktVEIoF7U1yKO+6JKkyCDD1nYNchHM/c4nMV2ZHnYF+Ar3FIA
-QbkHQ3P1iljyDKHxLsyDAAE8KwMh2tsQRn1BZf9fNGcqYPYFO4aG3tswcrGTaSQb
-61ulmpesxvU8AA09dfXJE2Lqkt3+25wy3wymHhK84NmJlABZ5LBTaRobholgpKU2
-vdg58XCXR2G6wVq3bkKYFMSivKn4GCIqRsBrWsENAcBFdspe82H21fFMxtFHcqDy
-/WTi/I9jfGK2K5nuwBO3Q3GHDINTbiA0BjMjhky17Y25U0GtChW41TXUQjB8B1JA
-r80z/BH9vR27fxb6/kWXxAgTaQqN0FiN2sR6BNiMDjuyf4hXy/0=
-=+9mK
+iQIzBAEBCgAdFiEEmpBVhC3gQi0Nm3r9c9Rsn2gLtxUFAmsUPw4ACgkQc9Rsn2gL
+txVHRg/+Jx7onCGkRPk1yj1Eb8kTur7MUKmGmdsly7XA/1fS4ieLJwzUBOWeGK44
+fU3tbX2RhFMR/lHt29CwXLyDf4/xBa270Cw8YssMUs+vzN/Lmop9GXjkURXtc2Yi
+4Ixx6o0wMZ82ZCtil8xFqfNfsWRWM+rlPYwJ0tShTWeK4KRqLd0b2DhoOl1KxwWM
+eKyScAbipSnNt3FXdgHYZof0hYVn3NmZ74danGq93n21qt4mMe43ipk/tF924SWU
+NtdUjzbM+hmdMgaTWxZjjdt572C4iHaLz+IfEwdtlGSy1RZ1VOOdpUJ3RPjzRHoU
+8VjOXG9nGcZWcS+Wkww+0hSaaDS8fsADaW+arX1xZ/44xwAHCVIWVXvn+VKMe39N
+5Qgnn/+Z0J7gEFAqZR72nS+9vYld0DNoP/7A3HeA52Yf8093XQfHNNp/WraQrV8G
+Odu5gEpTIhcDBf/gtUyzH9etfXrbDPJzbXRt3TyvQywN1hsyyH33yaF8G90AraRV
+h3WarIpJ1iUqS09COsQIgqcfsRQKxqWaRroqUu+JfZ46WYi/0yXnxCG92UCYL7hq
+UFIleOjC9t7uHxrYYb37uD4ea03kdWR8LTagX85fCeCafNaqLQ6ulJk0DITFagO/
+fSjvnZt2K94wHxDIdCVdugVRIiekz9B2DXRmGZVoRs4NdYie6UM=
+=5Dy2
 -----END PGP SIGNATURE-----
