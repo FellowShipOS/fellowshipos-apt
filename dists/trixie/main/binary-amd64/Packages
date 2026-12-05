@@ -245,6 +245,34 @@ Description: The FellowshipOS desktop
  backend, with the shared themes and session starter.
 
 Package: fellowship-desktop
+Version: 0.16.0
+Architecture: amd64
+Maintainer: Chris <chris@fellowshipos.invalid>
+Installed-Size: 420192
+Depends: libgbm1, libinput10, libseat1, libudev1, libxkbcommon0, xkb-data, kbd,
+ libwayland-client0, libwayland-server0, libwayland-egl1, libegl1,
+ libegl-mesa0, libgl1-mesa-dri, fonts-dejavu-core, dbus,
+ xdg-desktop-portal, xdg-desktop-portal-gtk, libglib2.0-0t64, libglib2.0-bin, file,
+ pipewire, pipewire-pulse, pipewire-alsa, wireplumber, libspa-0.2-bluetooth, greetd, cage, accountsservice,
+ pkexec, polkitd, iproute2, xwayland, libxcb-cursor0, libpipewire-0.3-0t64, flatpak, qt6-wayland, qtwayland5, packagekit, appstream, apt-config-icons, curl, sqv, ca-certificates,
+ gsettings-desktop-schemas, geoclue-2.0,
+ openssh-client, ssh-askpass-gnome, gpg-agent, gpgconf, pinentry-gnome3,
+ gstreamer1.0-tools, gstreamer1.0-plugins-base, gstreamer1.0-plugins-good,
+ strider, fellowship-theme-studio
+Filename: pool/main/f/fellowship-desktop/fellowship-desktop_0.16.0_amd64.deb
+Size: 96149720
+MD5sum: 4061a313cdddbcf2c0eb643d2a9da020
+SHA1: c4084f3888b6aa4b20c11dca11085de5bf126762
+SHA256: 79e1ae69f9a64c23bc2c6b761148c4a0eed12a92cf1df6f2347e8acdd4d82ad6
+Section: x11
+Priority: optional
+Description: The FellowshipOS desktop
+ The Wayland compositor, the shell (top bar, dock, launcher), the
+ Fellowship graphical greeter and appearance service, the fellowship-msg
+ control tool, the notification service, and the xdg-desktop-portal Settings
+ backend, with the shared themes and session starter.
+
+Package: fellowship-desktop
 Version: 0.4.10
 Architecture: amd64
 Maintainer: Chris <chris@fellowshipos.invalid>
@@ -818,6 +846,24 @@ Description: FellowshipOS release name
  the console's login banner and the GRUB boot entry, keeping Debian's
  release and code name where apt and install scripts look for them.
 
+Package: fellowship-release
+Version: 0.16.0
+Architecture: all
+Maintainer: Chris <chris@fellowshipos.invalid>
+Installed-Size: 20
+Depends: base-files
+Filename: pool/main/f/fellowship-release/fellowship-release_0.16.0_all.deb
+Size: 2172
+MD5sum: 9ff26c73b506db9e00a2dfe8379d7145
+SHA1: 52f4168ac66aef53340d5cba95dcfc814eb6d7bb
+SHA256: 5932b347b0a578463c36fdc937508e228d290dec70fcc6a2ee956af32a9b78a1
+Section: admin
+Priority: optional
+Description: FellowshipOS release name
+ Names the system FellowshipOS Desktop 0.16.0 (The Shire) in /etc/os-release,
+ the console's login banner and the GRUB boot entry, keeping Debian's
+ release and code name where apt and install scripts look for them.
+
 Package: fellowship-theme-studio
 Version: 0.1.0
 Architecture: amd64
@@ -862,6 +908,28 @@ Description: Fellowship Theme Studio
  chosen colours, previews them without changing the desktop, applies them,
  and shares them as .fellowship-theme files.
 
+Package: fellowship-theme-studio
+Version: 0.3.0
+Architecture: amd64
+Maintainer: Chris <chris@fellowshipos.invalid>
+Installed-Size: 31280
+Depends: libc6, libgcc-s1, libwayland-client0, libxkbcommon0, libegl1
+Recommends: zenity
+Breaks: fellowship-desktop (<< 0.15.0)
+Replaces: fellowship-desktop (<< 0.15.0)
+Filename: pool/main/f/fellowship-theme-studio/fellowship-theme-studio_0.3.0_amd64.deb
+Size: 6832836
+MD5sum: 9ad1295925a3f76ed51cc22f59110745
+SHA1: 78fe883f9e008aee1b1fb4f2b8ef5fb70b513aa2
+SHA256: 97db61cc8f626eb6151b5573dfb4aabd3868f4f6e63e7b2841c667dcc6245817
+Section: x11
+Priority: optional
+Homepage: https://github.com/slackerchris/fellowship-theme-studio
+Description: Fellowship Theme Studio
+ Creates coordinated light and dark FellowshipOS themes from a picture or
+ chosen colours, previews them without changing the desktop, applies them,
+ and shares them as .fellowship-theme files.
+
 Package: strider
 Version: 0.1.0
 Architecture: amd64
@@ -885,6 +953,29 @@ Description: Strider, the FellowshipOS file manager
  default, spatial windows as an option, the freedesktop Trash and
  thumbnails, Open With and network places.
 
+Package: strider
+Version: 0.2.0
+Architecture: amd64
+Maintainer: Chris <chris@fellowshipos.invalid>
+Installed-Size: 36464
+Depends: libc6, libgcc-s1, libatomic1, libglib2.0-0t64, zlib1g,
+ libwayland-client0, libxkbcommon0, libegl1
+Recommends: gvfs
+Breaks: fellowship-desktop (<< 0.14.0)
+Replaces: fellowship-desktop (<< 0.14.0)
+Filename: pool/main/f/strider/strider_0.2.0_amd64.deb
+Size: 7959684
+MD5sum: ea737786793d9682e8b7b81e76732037
+SHA1: 6e5a3091883703db134e0fb61b4fca9df4f919c6
+SHA256: f2231d6a7a3c39548044a616d04cd09f9ae8946bb6b751e9b84c13055b6fd270
+Section: utils
+Priority: optional
+Homepage: https://github.com/slackerchris/strider
+Description: Strider, the FellowshipOS file manager
+ Old (GNOME 2) Nautilus's way of working, rebuilt: a browser window by
+ default, spatial windows as an option, the freedesktop Trash and
+ thumbnails, Open With and network places.
+
 Package: westlight
 Version: 0.1.0
 Architecture: amd64
@@ -898,6 +989,27 @@ Size: 8034044
 MD5sum: 8d09612f8465bdd3d25492e12530b571
 SHA1: d8067631c2f009482e56ffbac1f5aa0f056e788f
 SHA256: 31c9a1f34a3db807f58d984b88af8aa2126db652d6856955efd24f0fec11c999
+Section: graphics
+Priority: optional
+Homepage: https://github.com/slackerchris/westlight
+Description: Westlight, the FellowshipOS image viewer and editor
+ Views pictures in Strider's order and makes everyday edits: crop, rotate,
+ straighten and resize, saving a copy or replacing the original with the
+ original kept.
+
+Package: westlight
+Version: 0.2.0
+Architecture: amd64
+Maintainer: Chris <chris@fellowshipos.invalid>
+Installed-Size: 36472
+Depends: libc6, libgcc-s1, libatomic1, libglib2.0-0t64, zlib1g, libwebp7,
+ libwayland-client0, libxkbcommon0, libegl1, fellowship-desktop (>= 0.12.0)
+Recommends: zenity
+Filename: pool/main/f/westlight/westlight_0.2.0_amd64.deb
+Size: 8088316
+MD5sum: f8648c674d3456f4a495adfd26a52cf9
+SHA1: 418dd4713d69fee5a3b621a6c2ae7680bbd844cd
+SHA256: 8bbe87367b5c4311e4d0690ec41a3fb2f97d4c2f8b09857fe104ff6e49a01018
 Section: graphics
 Priority: optional
 Homepage: https://github.com/slackerchris/westlight
