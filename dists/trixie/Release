@@ -3,16 +3,16 @@ Label: FellowshipOS
 Suite: trixie
 Codename: trixie
 Version: 0.22.0
-Date: Sun, 06 Dec 2026 08:41:46 GMT
+Date: Sun, 06 Dec 2026 18:11:19 GMT
 Architectures: amd64
 Components: main
 Description: FellowshipOS Desktop updates for Debian trixie
 MD5Sum:
- 110c90929eff5c018a5e1ebdd692edcc            83071 main/binary-amd64/Packages
- a64a62e16d6eccf0f0b4018c9914b83e            11289 main/binary-amd64/Packages.gz
+ a74338803f0eff90be3d9628385143c0            85098 main/binary-amd64/Packages
+ 8e27e75e84e84cd13130f053ee5c58ed            11573 main/binary-amd64/Packages.gz
 SHA256:
- 22ede4c6bd1d19d6528fa9b4a5d81703df18aeb63abb4d00a5a4352029e5592e            83071 main/binary-amd64/Packages
- 5e6466d6dd0f05e36dc500e2168721d5b670e0625d7cb83096162474c2a003f3            11289 main/binary-amd64/Packages.gz
+ ec69b8f1fc1a05419a881ee9a37334a96600aeaa5f3b3f103ad8d43fb28e7862            85098 main/binary-amd64/Packages
+ 6c83ea334ae31ddef075044f1d27e174d98af0c73a57dfc106d0824344d105bb            11573 main/binary-amd64/Packages.gz
 SHA512:
- 95cff846709310a148e7d74fe18ce1a129eb80b174e716d706f3d87f97e7be88ad3e4c4043675708f26aabc175486f16b8878258b894e7ebb964ab6cb1d04162            83071 main/binary-amd64/Packages
- b8942b1d61592d2064f79b8992770aacd22242f4dccf828d714fd66dfef6b79aad9a98907c3b86e887c070d0f180cde94a77b617de572425fbc03e4e4201fa0c            11289 main/binary-amd64/Packages.gz
+ 0f99b3669d9a39863fbac96bec5a7b69371789696167d84e3b4e16a59348826a52dd502dedf1cb8aab53edfb90e1737ad5797822058b6c4657b8fbafac453511            85098 main/binary-amd64/Packages
+ 2cb23b99c7276f6c66ebc0f591b8251e41ddd058d8109c2856ba6cbf921a42bd327f2a21dda39e4f7e48914dbc946c83078561f3eb37cca5c1cac4f958650d6f            11573 main/binary-amd64/Packages.gz
