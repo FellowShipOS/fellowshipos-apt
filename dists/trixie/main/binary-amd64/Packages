@@ -318,6 +318,26 @@ Description: Fellowship Connect headless peer-to-peer connectivity service
  (fellowship.transfer.v1) for FellowshipOS Desktop and FellowshipOS-NAS.
  Ships disabled by default until explicitly enabled; zero GUI dependencies.
 
+Package: fellowship-connect
+Version: 0.7.4
+Architecture: amd64
+Maintainer: Chris <chris@fellowshipos.invalid>
+Installed-Size: 18580
+Depends: libc6, libgcc-s1, libsqlite3-0, systemd, polkitd
+Recommends: avahi-daemon, ufw
+Filename: pool/main/f/fellowship-connect/fellowship-connect_0.7.4_amd64.deb
+Size: 4115368
+MD5sum: b1082607eb24e37eb13bf257d9d154f0
+SHA1: df44c9dd5e386c2876347b57a65b3b768b822af0
+SHA256: f38bad294d6d3df42e3b8c4b3a63a96ac70f19c6c5451166bc7335c97077d34c
+Section: net
+Priority: optional
+Homepage: https://github.com/slackerchris/fellowship-connect
+Description: Fellowship Connect headless peer-to-peer connectivity service
+ Optional native connectivity daemon, CLI, and scoped file-transfer module
+ (fellowship.transfer.v1) for FellowshipOS Desktop and FellowshipOS-NAS.
+ Ships disabled by default until explicitly enabled; zero GUI dependencies.
+
 Package: fellowship-connect-desktop
 Version: 0.1.0
 Architecture: amd64
@@ -619,6 +639,27 @@ Size: 24673044
 MD5sum: 0e52c9366d92b5fd700f83511d055d8b
 SHA1: 6f3774760b55ed87b313457d1875a1b5c1b1f10f
 SHA256: 180e69398a665b1fedb4e6d02ee7244deac5ef16eeea06357cf4326ca68df0fa
+Section: net
+Priority: optional
+Homepage: https://github.com/slackerchris/fellowship-connect
+Description: The Council, Seeing Stone, and The Commons (Fellowship Connect) desktop apps
+ The Council (pair devices and manage trust), Seeing Stone (direct encrypted
+ view-only screen sharing over ScreenCast/PipeWire), The Commons (browse and
+ mount shared folders over Connect without exposing SMB/SSH), and the per-user
+ session agent. Works on both FellowshipOS Desktop and Ubuntu.
+
+Package: fellowship-connect-desktop
+Version: 0.7.4
+Architecture: amd64
+Maintainer: Chris <chris@fellowshipos.invalid>
+Installed-Size: 108596
+Depends: libc6, libgcc-s1, fellowship-connect (= 0.7.4), libwayland-client0 | libx11-6, libxkbcommon0, libegl1 | libgl1, libgstreamer1.0-0, libgstreamer-plugins-base1.0-0
+Recommends: zenity, fuse3, gstreamer1.0-pipewire, gstreamer1.0-plugins-base, gstreamer1.0-plugins-good
+Filename: pool/main/f/fellowship-connect-desktop/fellowship-connect-desktop_0.7.4_amd64.deb
+Size: 24720308
+MD5sum: c3bb516cc18843a8e3f119bb8655e262
+SHA1: 5eaf69f42a5e5ce0e8a549cfef9fec33c70fcc30
+SHA256: 764768b00348f4dbc0debce105c92a0d211c775559e89dc5bcea6461d0f50084
 Section: net
 Priority: optional
 Homepage: https://github.com/slackerchris/fellowship-connect
@@ -1096,6 +1137,35 @@ Size: 97987348
 MD5sum: ba6706ec8f790f33467eee3b328d50e1
 SHA1: 828e17dd153883930d9c6dd29d3c5cb88ca83726
 SHA256: 1967ed93b93305fc81d76b50a8488e965b5e57a8ae289e7bfdb2d9d091836e0a
+Section: x11
+Priority: optional
+Description: The FellowshipOS desktop
+ The Wayland compositor, the shell (top bar, dock, launcher), the
+ Fellowship graphical greeter and appearance service, the fellowship-msg
+ control tool, the notification service, and the xdg-desktop-portal Settings
+ backend, with the shared themes and session starter.
+
+Package: fellowship-desktop
+Version: 0.23.1
+Architecture: amd64
+Maintainer: Chris <chris@fellowshipos.invalid>
+Installed-Size: 430692
+Depends: libgbm1, libinput10, libseat1, libudev1, libxkbcommon0, xkb-data, kbd,
+ libwayland-client0, libwayland-server0, libwayland-egl1, libegl1,
+ libegl-mesa0, libgl1-mesa-dri, fonts-dejavu-core, dbus,
+ xdg-desktop-portal, xdg-desktop-portal-gtk, libglib2.0-0t64, libglib2.0-bin, file,
+ pipewire, pipewire-pulse, pipewire-alsa, wireplumber, libspa-0.2-bluetooth, greetd, cage, accountsservice,
+ pkexec, polkitd, iproute2, xwayland, libxcb-cursor0, libpipewire-0.3-0t64, flatpak, qt6-wayland, qtwayland5, packagekit, appstream, apt-config-icons, curl, sqv, ca-certificates,
+ gsettings-desktop-schemas, geoclue-2.0, adduser, passwd,
+ openssh-client, ssh-askpass-gnome, gpg-agent, gpgconf, pinentry-gnome3,
+ gstreamer1.0-tools, gstreamer1.0-plugins-base, gstreamer1.0-plugins-good,
+ strider, fellowship-theme-studio, sting
+Recommends: fellowship-connect, fellowship-connect-desktop, seahorse
+Filename: pool/main/f/fellowship-desktop/fellowship-desktop_0.23.1_amd64.deb
+Size: 97990568
+MD5sum: c30993f2d9bf446c2f640d46fde80c86
+SHA1: 84782b97040ce11af5a09cfd7a65053228e099bd
+SHA256: fc0c183b464cfbb54ef9f8008b62b53a8afea771eac9ed8c6de2beb4a38ed7cb
 Section: x11
 Priority: optional
 Description: The FellowshipOS desktop
@@ -1819,6 +1889,24 @@ Section: admin
 Priority: optional
 Description: FellowshipOS release name
  Names the system FellowshipOS Desktop 0.23.0 (The Shire) in /etc/os-release,
+ the console's login banner and the GRUB boot entry, keeping Debian's
+ release and code name where apt and install scripts look for them.
+
+Package: fellowship-release
+Version: 0.23.1
+Architecture: all
+Maintainer: Chris <chris@fellowshipos.invalid>
+Installed-Size: 20
+Depends: base-files
+Filename: pool/main/f/fellowship-release/fellowship-release_0.23.1_all.deb
+Size: 2172
+MD5sum: 315a0c07d25656a424cc6fe04ae886da
+SHA1: 466bba69e31f1e9a4384c35f734a5e5e86cc435a
+SHA256: e34ed45713f4262be81055534a3d043f964919d492cf13af2f15671838070a33
+Section: admin
+Priority: optional
+Description: FellowshipOS release name
+ Names the system FellowshipOS Desktop 0.23.1 (The Shire) in /etc/os-release,
  the console's login banner and the GRUB boot entry, keeping Debian's
  release and code name where apt and install scripts look for them.
 
