@@ -298,6 +298,26 @@ Description: Fellowship Connect headless peer-to-peer connectivity service
  (fellowship.transfer.v1) for FellowshipOS Desktop and FellowshipOS-NAS.
  Ships disabled by default until explicitly enabled; zero GUI dependencies.
 
+Package: fellowship-connect
+Version: 0.7.2
+Architecture: amd64
+Maintainer: Chris <chris@fellowshipos.invalid>
+Installed-Size: 18556
+Depends: libc6, libgcc-s1, libsqlite3-0, systemd, polkitd
+Recommends: avahi-daemon, ufw
+Filename: pool/main/f/fellowship-connect/fellowship-connect_0.7.2_amd64.deb
+Size: 4112192
+MD5sum: 73b7ecd143a05d127780af33757b846b
+SHA1: cd78b1974cce582f0a113fd2aa97a60e9482facb
+SHA256: 02a10434d10524be75c71bf89e87fb7fdf009f13d10f0fa21380e434ae161d28
+Section: net
+Priority: optional
+Homepage: https://github.com/slackerchris/fellowship-connect
+Description: Fellowship Connect headless peer-to-peer connectivity service
+ Optional native connectivity daemon, CLI, and scoped file-transfer module
+ (fellowship.transfer.v1) for FellowshipOS Desktop and FellowshipOS-NAS.
+ Ships disabled by default until explicitly enabled; zero GUI dependencies.
+
 Package: fellowship-connect-desktop
 Version: 0.1.0
 Architecture: amd64
@@ -578,6 +598,27 @@ Size: 24649052
 MD5sum: d154ebd86997fa46ee912f62fd37903c
 SHA1: 6df05d454fcefd31efa8c2bff7d30dd342cfbf52
 SHA256: 260040395746840fdbcaebd40480f0969778ec317d0d3217dcd79da84de61675
+Section: net
+Priority: optional
+Homepage: https://github.com/slackerchris/fellowship-connect
+Description: The Council, Seeing Stone, and The Commons (Fellowship Connect) desktop apps
+ The Council (pair devices and manage trust), Seeing Stone (direct encrypted
+ view-only screen sharing over ScreenCast/PipeWire), The Commons (browse and
+ mount shared folders over Connect without exposing SMB/SSH), and the per-user
+ session agent. Works on both FellowshipOS Desktop and Ubuntu.
+
+Package: fellowship-connect-desktop
+Version: 0.7.2
+Architecture: amd64
+Maintainer: Chris <chris@fellowshipos.invalid>
+Installed-Size: 108368
+Depends: libc6, libgcc-s1, fellowship-connect (= 0.7.2), libwayland-client0 | libx11-6, libxkbcommon0, libegl1 | libgl1, libgstreamer1.0-0, libgstreamer-plugins-base1.0-0
+Recommends: zenity, fuse3, gstreamer1.0-pipewire, gstreamer1.0-plugins-base, gstreamer1.0-plugins-good
+Filename: pool/main/f/fellowship-connect-desktop/fellowship-connect-desktop_0.7.2_amd64.deb
+Size: 24673044
+MD5sum: 0e52c9366d92b5fd700f83511d055d8b
+SHA1: 6f3774760b55ed87b313457d1875a1b5c1b1f10f
+SHA256: 180e69398a665b1fedb4e6d02ee7244deac5ef16eeea06357cf4326ca68df0fa
 Section: net
 Priority: optional
 Homepage: https://github.com/slackerchris/fellowship-connect
