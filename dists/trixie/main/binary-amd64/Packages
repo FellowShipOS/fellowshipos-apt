@@ -924,6 +924,31 @@ Description: Sting, a native recoverable text editor
  highlighting, Markdown source/split/preview, session restoration and unsaved
  document recovery. Derived from RusTXT v0.6.0; upstream attribution retained.
 
+Package: sting
+Version: 0.2.1
+Architecture: amd64
+Maintainer: Chris <chris@fellowshipos.invalid>
+Installed-Size: 19080
+Depends: libc6, libgcc-s1, libatomic1, libxkbcommon0, libxkbcommon-x11-0,
+ libwayland-client0, libx11-6, libx11-xcb1, libxcursor1, libxi6, fontconfig,
+ fellowship-desktop (>= 0.15.0)
+Recommends: xdg-desktop-portal
+Breaks: fellowship-notepad (<< 0.2.0)
+Replaces: fellowship-notepad (<< 0.2.0)
+Provides: fellowship-notepad
+Filename: pool/main/f/sting/sting_0.2.1_amd64.deb
+Size: 6449660
+MD5sum: 88958151de7ef30beef73dd49d4e3f8b
+SHA1: f54bbd8abfdb85959bf1a8543366f7359c58e663
+SHA256: 071ddab3781fa96c86efe64ea09046057ca8769945fcb066fd58ac2e7a5ca20a
+Section: editors
+Priority: optional
+Homepage: https://github.com/FellowShipOS/fellowship-notepad
+Description: Sting, a native recoverable text editor
+ Windows 11 Notepad-inspired tabs and editing, lightweight native syntax
+ highlighting, Markdown source/split/preview, session restoration and unsaved
+ document recovery. Derived from RusTXT v0.6.0; upstream attribution retained.
+
 Package: strider
 Version: 0.1.0
 Architecture: amd64
