@@ -1104,6 +1104,29 @@ Description: Strider, the FellowshipOS file manager
  default, spatial windows as an option, the freedesktop Trash and
  thumbnails, Open With and network places.
 
+Package: strider
+Version: 0.5.0
+Architecture: amd64
+Maintainer: Chris <chris@fellowshipos.invalid>
+Installed-Size: 37800
+Depends: libc6, libgcc-s1, libatomic1, libglib2.0-0t64, zlib1g,
+ libwayland-client0, libxkbcommon0, libegl1, nfs-common, pkexec, polkitd
+Recommends: gvfs
+Breaks: fellowship-desktop (<< 0.14.0)
+Replaces: fellowship-desktop (<< 0.14.0)
+Filename: pool/main/f/strider/strider_0.5.0_amd64.deb
+Size: 8288592
+MD5sum: eff0ddefc36383fa9e9e5d721eb2f11c
+SHA1: 3d100aa2efcb9bc61240b7f4304c021ccd5fefa4
+SHA256: a3a9b85eb4e58d187d52dfe860429a88c44c96e8e534af08e0fff1684da3c0e1
+Section: utils
+Priority: optional
+Homepage: https://github.com/FellowShipOS/strider
+Description: Strider, the FellowshipOS file manager
+ Old (GNOME 2) Nautilus's way of working, rebuilt: a browser window by
+ default, spatial windows as an option, the freedesktop Trash and
+ thumbnails, Open With and network places.
+
 Package: westlight
 Version: 0.1.0
 Architecture: amd64
