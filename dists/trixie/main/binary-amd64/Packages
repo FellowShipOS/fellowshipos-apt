@@ -209,6 +209,27 @@ Description: The FellowshipOS desktop
  control tool, the notification service, and the xdg-desktop-portal Settings
  backend, with the shared themes and session starter.
 
+Package: fellowship-index
+Version: 0.1.0
+Architecture: amd64
+Maintainer: Chris <chris@fellowshipos.invalid>
+Installed-Size: 4844
+Depends: libc6, libgcc-s1, libsqlite3-0 (>= 3.34), dbus-user-session | dbus-x11
+Recommends: upower
+Filename: pool/main/f/fellowship-index/fellowship-index_0.1.0_amd64.deb
+Size: 1363724
+MD5sum: 6dacc11cc830100649474fe7c7a3c81d
+SHA1: 3d676efc6130247a9c20a6b87803028e78f0281c
+SHA256: 846e5f0c7c7d530d0e7a7458828c2b223c8abeade87e862d7a25c95124b1f30d
+Section: utils
+Priority: optional
+Homepage: https://github.com/FellowShipOS/fellowship-index
+Description: File search index for FellowshipOS
+ Keeps a list of each person's files (names, folders, type, size and dates)
+ current as they change, so Strider finds files as you type. It runs as
+ each person, keeps the list where only they can read it, and logs no
+ file names.
+
 Package: fellowship-release
 Version: 1.0.0~rc3
 Architecture: all
