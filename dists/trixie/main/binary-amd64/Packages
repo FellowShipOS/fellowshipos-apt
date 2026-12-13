@@ -122,35 +122,6 @@ Description: The Council, Seeing Stone, and The Commons (Fellowship Connect) des
  session agent. Works on both FellowshipOS Desktop and Ubuntu.
 
 Package: fellowship-desktop
-Version: 1.0.0~rc4
-Architecture: amd64
-Maintainer: Chris <chris@fellowshipos.invalid>
-Installed-Size: 434592
-Depends: libgbm1, libinput10, libseat1, libudev1, libxkbcommon0, xkb-data, kbd, locales,
- libwayland-client0, libwayland-server0, libwayland-egl1, libegl1,
- libegl-mesa0, libgl1-mesa-dri, fonts-dejavu-core, dbus,
- xdg-desktop-portal, xdg-desktop-portal-gtk, libglib2.0-0t64, libglib2.0-bin, file,
- pipewire, pipewire-pulse, pipewire-alsa, wireplumber, libspa-0.2-bluetooth, greetd (>= 0.10.3-4+fellowship1), cage, accountsservice,
- pkexec, polkitd, iproute2, xwayland, libxcb-cursor0, libpipewire-0.3-0t64, flatpak, qt6-wayland, qtwayland5, packagekit, appstream, apt-config-icons, curl, sqv, ca-certificates,
- gsettings-desktop-schemas, geoclue-2.0, adduser, passwd, libpam-pwquality, libpwquality-tools,
- openssh-client, ssh-askpass-gnome, gpg-agent, gpgconf, pinentry-gnome3,
- gstreamer1.0-tools, gstreamer1.0-plugins-base, gstreamer1.0-plugins-good,
- strider, fellowship-theme-studio, sting
-Recommends: fellowship-connect, fellowship-connect-desktop, seahorse
-Filename: pool/main/f/fellowship-desktop/fellowship-desktop_1.0.0~rc4_amd64.deb
-Size: 98514792
-MD5sum: e76fbdc0c9f443a5be3fddbd5902d440
-SHA1: 4c2e2f8b455ccc4391401e39036e5675b6777471
-SHA256: b880073ee3e0d10762f9fb029334977150d3da623ba8f5fc900a5b84ed381926
-Section: x11
-Priority: optional
-Description: The FellowshipOS desktop
- The Wayland compositor, the shell (top bar, dock, launcher), the
- Fellowship graphical greeter and appearance service, the fellowship-msg
- control tool, the notification service, and the xdg-desktop-portal Settings
- backend, with the shared themes and session starter.
-
-Package: fellowship-desktop
 Version: 1.0.0~rc5
 Architecture: amd64
 Maintainer: Chris <chris@fellowshipos.invalid>
@@ -210,6 +181,36 @@ Description: The FellowshipOS desktop
  control tool, the notification service, and the xdg-desktop-portal Settings
  backend, with the shared themes and session starter.
 
+Package: fellowship-desktop
+Version: 1.0.0~rc7
+Architecture: amd64
+Maintainer: Chris <chris@fellowshipos.invalid>
+Installed-Size: 330504
+Depends: libgbm1, libinput10, libseat1, libudev1, libxkbcommon0, xkb-data, kbd, locales,
+ libwayland-client0, libwayland-server0, libwayland-egl1, libegl1,
+ libegl-mesa0, libgl1-mesa-dri, fonts-dejavu-core, dbus,
+ xdg-desktop-portal, xdg-desktop-portal-gtk, libglib2.0-0t64, libglib2.0-bin, file,
+ pipewire, pipewire-pulse, pipewire-alsa, wireplumber, libspa-0.2-bluetooth, greetd (>= 0.10.3-4+fellowship1), cage, accountsservice,
+ pkexec, polkitd, iproute2, xwayland, libxcb-cursor0, libpipewire-0.3-0t64, flatpak, qt6-wayland, qtwayland5, packagekit, appstream, apt-config-icons, curl, sqv, ca-certificates,
+ gsettings-desktop-schemas, geoclue-2.0, adduser, passwd, libpam-pwquality, libpwquality-tools,
+ openssh-client, ssh-askpass-gnome, gpg-agent, gpgconf, pinentry-gnome3,
+ pciutils, mokutil,
+ gstreamer1.0-tools, gstreamer1.0-plugins-base, gstreamer1.0-plugins-good,
+ strider, fellowship-theme-studio, sting
+Recommends: fellowship-connect, fellowship-connect-desktop, seahorse
+Filename: pool/main/f/fellowship-desktop/fellowship-desktop_1.0.0~rc7_amd64.deb
+Size: 48887372
+MD5sum: ce2a34db17d0d1c2cd5f8369b50519ee
+SHA1: ac2e1f672b0c615a4921841fd7520e5f6628ba36
+SHA256: 51e2fcb4034dad63ccc86e3cf1dd585da3bfe1f016f858ce9c5b50c421e1d83d
+Section: x11
+Priority: optional
+Description: The FellowshipOS desktop
+ The Wayland compositor, the shell (top bar, dock, launcher), the
+ Fellowship graphical greeter and appearance service, the fellowship-msg
+ control tool, the notification service, and the xdg-desktop-portal Settings
+ backend, with the shared themes and session starter.
+
 Package: fellowship-index
 Version: 0.1.0
 Architecture: amd64
@@ -230,24 +231,6 @@ Description: File search index for FellowshipOS
  current as they change, so Strider finds files as you type. It runs as
  each person, keeps the list where only they can read it, and logs no
  file names.
-
-Package: fellowship-release
-Version: 1.0.0~rc4
-Architecture: all
-Maintainer: Chris <chris@fellowshipos.invalid>
-Installed-Size: 20
-Depends: base-files
-Filename: pool/main/f/fellowship-release/fellowship-release_1.0.0~rc4_all.deb
-Size: 2178
-MD5sum: e5ef089e4199d0d124769d34db792de4
-SHA1: f2d028a3fcfe697daab49bf505f63c59d8bac3fd
-SHA256: 114c55934ca772c51a79132c05d5f96f20241366e3bfd5933bf3a9471ef28ff0
-Section: admin
-Priority: optional
-Description: FellowshipOS release name
- Names the system FellowshipOS Desktop 1.0.0~rc4 (The Shire) in /etc/os-release,
- the console's login banner and the GRUB boot entry, keeping Debian's
- release and code name where apt and install scripts look for them.
 
 Package: fellowship-release
 Version: 1.0.0~rc5
@@ -282,6 +265,24 @@ Section: admin
 Priority: optional
 Description: FellowshipOS release name
  Names the system FellowshipOS Desktop 1.0.0~rc6 (The Shire) in /etc/os-release,
+ the console's login banner and the GRUB boot entry, keeping Debian's
+ release and code name where apt and install scripts look for them.
+
+Package: fellowship-release
+Version: 1.0.0~rc7
+Architecture: all
+Maintainer: Chris <chris@fellowshipos.invalid>
+Installed-Size: 60
+Depends: base-files
+Filename: pool/main/f/fellowship-release/fellowship-release_1.0.0~rc7_all.deb
+Size: 2408
+MD5sum: d717418e25315c73023999ead3f1a1b0
+SHA1: 467ece77950b4785ff35aed72746023672240a3b
+SHA256: ca6123814abea64f77db1072e1152d8dde7a0bb6acab3650004cb3879e53fbe9
+Section: admin
+Priority: optional
+Description: FellowshipOS release name
+ Names the system FellowshipOS Desktop 1.0.0~rc7 (The Shire) in /etc/os-release,
  the console's login banner and the GRUB boot entry, keeping Debian's
  release and code name where apt and install scripts look for them.
 
