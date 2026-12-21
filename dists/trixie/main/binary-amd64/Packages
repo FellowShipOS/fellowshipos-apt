@@ -423,31 +423,6 @@ Description: Reckoning, the FellowshipOS calendar
  the window is closed.
 
 Package: sting
-Version: 0.5.0
-Architecture: amd64
-Maintainer: Chris <chris@fellowshipos.invalid>
-Installed-Size: 19340
-Depends: libc6, libgcc-s1, libatomic1, libxkbcommon0, libxkbcommon-x11-0,
- libwayland-client0, libx11-6, libx11-xcb1, libxcursor1, libxi6, fontconfig,
- fellowship-desktop (>= 0.15.0)
-Recommends: xdg-desktop-portal, espeak-ng, pipewire-bin, libsecret-tools, curl, whisper.cpp-tools
-Breaks: fellowship-notepad (<< 0.2.0)
-Replaces: fellowship-notepad (<< 0.2.0)
-Provides: fellowship-notepad
-Filename: pool/main/f/sting/sting_0.5.0_amd64.deb
-Size: 6529636
-MD5sum: 5df236b6a452e5f82ca842bfb108b7b2
-SHA1: ac76ba587a1d868f3917e95945c30e9cc621b227
-SHA256: c9233dbeb4f96b1bf81fbc934a7cc92f7a4a9633c01acb104bd1f493cc640de4
-Section: editors
-Priority: optional
-Homepage: https://github.com/FellowShipOS/fellowship-notepad
-Description: Sting, a native recoverable text editor
- Windows 11 Notepad-inspired tabs and editing, lightweight native syntax
- highlighting, Markdown source/split/preview, session restoration and unsaved
- document recovery. Derived from RusTXT v0.6.0; upstream attribution retained.
-
-Package: sting
 Version: 0.5.1
 Architecture: amd64
 Maintainer: Chris <chris@fellowshipos.invalid>
@@ -489,6 +464,31 @@ Size: 6532092
 MD5sum: e006dd6c76fc1d6bd5de0aef3f985a1b
 SHA1: a8f812b7218c87a9e563f5f1efb42baf98a3adb7
 SHA256: 546751249cf8ed1a61f622c1491b721fdafcdf922cafcfc8f659dfbce37cc6f4
+Section: editors
+Priority: optional
+Homepage: https://github.com/FellowShipOS/fellowship-notepad
+Description: Sting, a native recoverable text editor
+ Windows 11 Notepad-inspired tabs and editing, lightweight native syntax
+ highlighting, Markdown source/split/preview, session restoration and unsaved
+ document recovery. Derived from RusTXT v0.6.0; upstream attribution retained.
+
+Package: sting
+Version: 0.6.0
+Architecture: amd64
+Maintainer: Chris <chris@fellowshipos.invalid>
+Installed-Size: 19492
+Depends: libc6, libgcc-s1, libatomic1, libxkbcommon0, libxkbcommon-x11-0,
+ libwayland-client0, libx11-6, libx11-xcb1, libxcursor1, libxi6, fontconfig,
+ fellowship-desktop (>= 0.15.0)
+Recommends: xdg-desktop-portal, espeak-ng, pipewire-bin, libsecret-tools, curl, whisper.cpp-tools
+Breaks: fellowship-notepad (<< 0.2.0)
+Replaces: fellowship-notepad (<< 0.2.0)
+Provides: fellowship-notepad
+Filename: pool/main/f/sting/sting_0.6.0_amd64.deb
+Size: 6583640
+MD5sum: 685f4afda95a89f6beaeb0752992d05a
+SHA1: 321e51a92052ce7d3cb7b2406e7c82e5bf17f99d
+SHA256: af042a08046648635070299dd59621fe7bdc13968910134d76045714375c7d64
 Section: editors
 Priority: optional
 Homepage: https://github.com/FellowShipOS/fellowship-notepad
