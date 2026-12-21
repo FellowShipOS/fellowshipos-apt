@@ -609,3 +609,23 @@ Description: Westlight, the FellowshipOS image viewer and editor
  straighten and resize, saving a copy or replacing the original with the
  original kept.
 
+Package: whisper.cpp-tools
+Version: 1.9.6-0fellowship1
+Architecture: amd64
+Maintainer: Chris <chris@fellowshipos.invalid>
+Installed-Size: 19352
+Depends: libc6, libgcc-s1, libstdc++6, libgomp1
+Filename: pool/main/f/whisper.cpp-tools/whisper.cpp-tools_1.9.6-0fellowship1_amd64.deb
+Size: 2331420
+MD5sum: 148776b83c3a3b7eae72df729dbb5348
+SHA1: cd2f8c2577aba2b9301bf4144f4736ad037a7615
+SHA256: 49e9bf75dc9f3ba4c6d26cd903b21a3ba1508d9eb53b9b8470b0c3332a324114
+Section: sound
+Priority: optional
+Homepage: https://github.com/ggml-org/whisper.cpp
+Description: Speech recognition on this computer (whisper.cpp)
+ whisper-cli turns recorded speech into text with OpenAI's Whisper models,
+ entirely on this computer. Sting's dictation uses it. FellowshipOS's build
+ of upstream whisper.cpp until Debian's own reaches the release; models are
+ downloaded separately.
+
