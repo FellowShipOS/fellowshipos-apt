@@ -422,6 +422,26 @@ Description: Reckoning, the FellowshipOS calendar
  in and out. A small service keeps the calendars and shows reminders while
  the window is closed.
 
+Package: sherpa-onnx-stream
+Version: 2.0.4-0fellowship1
+Architecture: amd64
+Maintainer: Chris <chris@fellowshipos.invalid>
+Installed-Size: 6084
+Depends: libonnxruntime1.21, libc6, libstdc++6, libgcc-s1
+Filename: pool/main/f/sherpa-onnx-stream/sherpa-onnx-stream_2.0.4-0fellowship1_amd64.deb
+Size: 1767664
+MD5sum: 602a8feb7d69f1e2f8a24fdb0e911deb
+SHA1: 334232e23e50d480d1cbc7ea5e9a508e315bb9b6
+SHA256: 6508b629a46d9fe2fc034302015f1e86052941b06652c4a68bc994db075a126b
+Section: sound
+Priority: optional
+Homepage: https://github.com/k2-fsa/sherpa-onnx
+Description: live speech to text with sherpa-onnx, for Sting's dictation
+ sherpa-onnx-stream reads 16 kHz sound on standard input and prints the
+ words as they are spoken, using sherpa-onnx's streaming models (such as
+ NVIDIA's Nemotron Speech Streaming) on this computer. Sting's dictation
+ runs it; models are downloaded by Sting.
+
 Package: sting
 Version: 0.5.2
 Architecture: amd64
