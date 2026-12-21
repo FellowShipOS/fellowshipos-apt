@@ -381,6 +381,26 @@ Description: minimal Wayland login manager
  greetd is a minimal and flexible login manager daemon that makes no
  assumptions about what you want to launch.
 
+Package: piper-tts
+Version: 1.9.2-0fellowship1
+Architecture: amd64
+Maintainer: Chris <chris@fellowshipos.invalid>
+Installed-Size: 49912
+Depends: python3 (>= 3.9), python3-onnxruntime (>= 1), python3-pathvalidate (>= 3), libc6
+Filename: pool/main/f/piper-tts/piper-tts_1.9.2-0fellowship1_amd64.deb
+Size: 31999148
+MD5sum: a2a8015eda607bfcacaa7cd2b157abc6
+SHA1: ead7ebe83b1b5c0a3de11afbb7ce71a17dec5dc0
+SHA256: 47b7f85180d0e24816a435c3148963b3ab5d6ea94b80f61f3e461ae8e118f953
+Section: sound
+Priority: optional
+Homepage: https://github.com/OHF-Voice/piper1-gpl
+Description: Natural-sounding text to speech that works offline (Piper)
+ piper-tts reads text aloud with neural voices, entirely on this computer.
+ Sting's read aloud uses it. FellowshipOS's build of upstream Piper; voices
+ are downloaded separately. The command is piper-tts, not piper: Debian's
+ piper package is an unrelated app for configuring gaming mice.
+
 Package: reckoning
 Version: 0.1.0
 Architecture: amd64
