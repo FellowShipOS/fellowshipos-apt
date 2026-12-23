@@ -422,6 +422,27 @@ Description: Reckoning, the FellowshipOS calendar
  in and out. A small service keeps the calendars and shows reminders while
  the window is closed.
 
+Package: reckoning
+Version: 0.2.0
+Architecture: amd64
+Maintainer: Chris <chris@fellowshipos.invalid>
+Installed-Size: 33372
+Depends: libc6, libgcc-s1, libxkbcommon0, libwayland-client0, libwayland-egl1,
+ libegl1, libfontconfig1, fontconfig, tzdata, dbus-user-session | dbus-x11
+Recommends: xdg-desktop-portal
+Filename: pool/main/f/reckoning/reckoning_0.2.0_amd64.deb
+Size: 8312844
+MD5sum: 8cd9c353938cdfeda68581d96ce3ef0b
+SHA1: 6d0a8ee7e9b451f3483f622a9a72cc3f32796cb0
+SHA256: 090cbebf255ec2c9b00b4f1a4eb37e40b2690ff40f077410667fa883a7fbc7df
+Section: utils
+Priority: optional
+Homepage: https://github.com/FellowShipOS/reckoning
+Description: Reckoning, the FellowshipOS calendar
+ Month, week and day views, repeating events, reminders, and calendar files
+ in and out. A small service keeps the calendars and shows reminders while
+ the window is closed.
+
 Package: sherpa-onnx-stream
 Version: 2.0.4-0fellowship1
 Architecture: amd64
