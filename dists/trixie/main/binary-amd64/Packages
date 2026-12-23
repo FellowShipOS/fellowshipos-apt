@@ -122,36 +122,6 @@ Description: The Council, Seeing Stone, and The Commons (Fellowship Connect) des
  session agent. Works on both FellowshipOS Desktop and Ubuntu.
 
 Package: fellowship-desktop
-Version: 1.0.0~rc8.3
-Architecture: amd64
-Maintainer: Chris <chris@fellowshipos.invalid>
-Installed-Size: 353924
-Depends: libgbm1, libinput10, libseat1, libudev1, libxkbcommon0, xkb-data, kbd, locales,
- libwayland-client0, libwayland-server0, libwayland-egl1, libegl1,
- libegl-mesa0, libgl1-mesa-dri, fonts-dejavu-core, dbus,
- xdg-desktop-portal, xdg-desktop-portal-gtk, libglib2.0-0t64, libglib2.0-bin, file,
- pipewire, pipewire-pulse, pipewire-alsa, wireplumber, libspa-0.2-bluetooth, greetd (>= 0.10.3-4+fellowship1), cage, accountsservice,
- pkexec, polkitd, iproute2, xwayland, libxcb-cursor0, libpipewire-0.3-0t64, flatpak, qt6-wayland, qtwayland5, packagekit, appstream, apt-config-icons, curl, sqv, ca-certificates,
- gsettings-desktop-schemas, geoclue-2.0, adduser, passwd, libpam-pwquality, libpwquality-tools,
- openssh-client, ssh-askpass-gnome, gpg-agent, gpgconf, pinentry-gnome3,
- pciutils, mokutil,
- gstreamer1.0-tools, gstreamer1.0-plugins-base, gstreamer1.0-plugins-good,
- strider, fellowship-theme-studio, sting
-Recommends: fellowship-connect, fellowship-connect-desktop, seahorse
-Filename: pool/main/f/fellowship-desktop/fellowship-desktop_1.0.0~rc8.3_amd64.deb
-Size: 50648696
-MD5sum: 5213d95a8179fff7c9f4382b9ed927f9
-SHA1: c7ef9b278dd4aec77a14f9fdce72cd983ed03537
-SHA256: e82a940d58937346117b16c5ff53607891f4c575103f238e7e17770359492684
-Section: x11
-Priority: optional
-Description: The FellowshipOS desktop
- The Wayland compositor, the shell (top bar, dock, launcher), the
- Fellowship graphical greeter and appearance service, the fellowship-msg
- control tool, the notification service, and the xdg-desktop-portal Settings
- backend, with the shared themes and session starter.
-
-Package: fellowship-desktop
 Version: 1.0.0~rc8.4
 Architecture: amd64
 Maintainer: Chris <chris@fellowshipos.invalid>
@@ -211,6 +181,37 @@ Description: The FellowshipOS desktop
  control tool, the notification service, and the xdg-desktop-portal Settings
  backend, with the shared themes and session starter.
 
+Package: fellowship-desktop
+Version: 1.0.0~rc8.6
+Architecture: amd64
+Maintainer: Chris <chris@fellowshipos.invalid>
+Installed-Size: 354488
+Depends: libgbm1, libinput10, libseat1, libudev1, libxkbcommon0, xkb-data, kbd, locales,
+ libwayland-client0, libwayland-server0, libwayland-egl1, libegl1,
+ libegl-mesa0, libgl1-mesa-dri, fonts-dejavu-core, dbus,
+ xdg-desktop-portal, xdg-desktop-portal-gtk, libglib2.0-0t64, libglib2.0-bin, file,
+ pipewire, pipewire-pulse, pipewire-alsa, wireplumber, libspa-0.2-bluetooth, greetd (>= 0.10.3-4+fellowship1), cage, accountsservice,
+ pkexec, polkitd, iproute2, xwayland, libxcb-cursor0, libpipewire-0.3-0t64, flatpak, qt6-wayland, qtwayland5, packagekit, appstream, apt-config-icons, curl, sqv, ca-certificates,
+ gsettings-desktop-schemas, geoclue-2.0, adduser, passwd, libpam-pwquality, libpwquality-tools,
+ openssh-client, ssh-askpass-gnome, gpg-agent, gpgconf, pinentry-gnome3,
+ pciutils, mokutil,
+ gstreamer1.0-tools, gstreamer1.0-plugins-base, gstreamer1.0-plugins-good,
+ strider, fellowship-theme-studio, sting,
+ sudo-rs (>= 0.2.16-0+fellowship1)
+Recommends: fellowship-connect, fellowship-connect-desktop, seahorse
+Filename: pool/main/f/fellowship-desktop/fellowship-desktop_1.0.0~rc8.6_amd64.deb
+Size: 50812272
+MD5sum: 0c53b39f66d795f03149a0a362b4ada5
+SHA1: aff4c3ac80617cfe714ba8d3f2012bb74025b54b
+SHA256: da9739a8f724d3ab38d7d6d8d7ec6897ba2adbf31aa4738cb3b4808315add4a8
+Section: x11
+Priority: optional
+Description: The FellowshipOS desktop
+ The Wayland compositor, the shell (top bar, dock, launcher), the
+ Fellowship graphical greeter and appearance service, the fellowship-msg
+ control tool, the notification service, and the xdg-desktop-portal Settings
+ backend, with the shared themes and session starter.
+
 Package: fellowship-index
 Version: 0.1.0
 Architecture: amd64
@@ -231,26 +232,6 @@ Description: File search index for FellowshipOS
  current as they change, so Strider finds files as you type. It runs as
  each person, keeps the list where only they can read it, and logs no
  file names.
-
-Package: fellowship-release
-Version: 1.0.0~rc8.3
-Architecture: all
-Maintainer: Chris <chris@fellowshipos.invalid>
-Installed-Size: 84
-Depends: base-files
-Filename: pool/main/f/fellowship-release/fellowship-release_1.0.0~rc8.3_all.deb
-Size: 2884
-MD5sum: 451bbd2c0cc0eb061950f8afd74196e2
-SHA1: 2948ab10cf52084e61611c7a60c5b4d490b1c32d
-SHA256: 87eafa8624379fb20b2ada6c2f47c345d3902854ecbd759341e61da6af461176
-Section: admin
-Priority: optional
-Description: FellowshipOS release name and package sources
- Names the system FellowshipOS Desktop 1.0.0~rc8.3 (The Shire) in /etc/os-release,
- the console's login banner and the GRUB boot entry, keeping Debian's
- release and code name where apt and install scripts look for them.
- Also adds Debian's trixie-backports, pinned to the kernel, its headers and
- firmware, so DKMS drivers such as NVIDIA's can be built for the kernel.
 
 Package: fellowship-release
 Version: 1.0.0~rc8.4
@@ -287,6 +268,26 @@ Section: admin
 Priority: optional
 Description: FellowshipOS release name and package sources
  Names the system FellowshipOS Desktop 1.0.0~rc8.5 (The Shire) in /etc/os-release,
+ the console's login banner and the GRUB boot entry, keeping Debian's
+ release and code name where apt and install scripts look for them.
+ Also adds Debian's trixie-backports, pinned to the kernel, its headers and
+ firmware, so DKMS drivers such as NVIDIA's can be built for the kernel.
+
+Package: fellowship-release
+Version: 1.0.0~rc8.6
+Architecture: all
+Maintainer: Chris <chris@fellowshipos.invalid>
+Installed-Size: 32
+Depends: base-files
+Filename: pool/main/f/fellowship-release/fellowship-release_1.0.0~rc8.6_all.deb
+Size: 2888
+MD5sum: dbad10a203a0d1999492d7e40824b24b
+SHA1: 389843cad33d5294cef105ca021420d93cc93c5d
+SHA256: 66baa0717f2729848a75378958fa91b3917038575583c77869bced6956d535d1
+Section: admin
+Priority: optional
+Description: FellowshipOS release name and package sources
+ Names the system FellowshipOS Desktop 1.0.0~rc8.6 (The Shire) in /etc/os-release,
  the console's login banner and the GRUB boot entry, keeping Debian's
  release and code name where apt and install scripts look for them.
  Also adds Debian's trixie-backports, pinned to the kernel, its headers and
@@ -607,6 +608,30 @@ Description: Strider, the FellowshipOS file manager
  Old (GNOME 2) Nautilus's way of working, rebuilt: a browser window by
  default, spatial windows as an option, the freedesktop Trash and
  thumbnails, Open With and network places.
+
+Package: sudo-rs
+Version: 0.2.16-0+fellowship1
+Architecture: amd64
+Maintainer: Chris <chris@fellowshipos.invalid>
+Installed-Size: 2524
+Depends: libc6 (>= 2.39), libgcc-s1, libpam0g, libpam-modules,
+ sudo (>= 1.9.16p2-3)
+Recommends: libapparmor1
+Filename: pool/main/f/sudo-rs/sudo-rs_0.2.16-0+fellowship1_amd64.deb
+Size: 588776
+MD5sum: e0d1ba35969b14fc03a722c57d5186a4
+SHA1: 9cacc4f07448d230d64f56807173bb5599189d70
+SHA256: ebbd18e7a228f7d938cbb15f3af094cf715d8ca2c848d66bd7b01d8cfc1acdfb
+Section: admin
+Priority: optional
+Homepage: https://github.com/trifectatechfoundation/sudo-rs
+Description: Rust-based sudo and su, as FellowshipOS's sudo command
+ sudo-rs is a safety-oriented reimplementation of sudo and su in Rust.
+ .
+ On FellowshipOS it is the sudo, sudoedit and visudo commands, through
+ update-alternatives, as on Ubuntu. Classic sudo stays installed, renamed
+ sudo.ws and visudo.ws, and "update-alternatives --config sudo" switches
+ between the two. Both read /etc/sudoers and /etc/sudoers.d.
 
 Package: westlight
 Version: 0.1.0
